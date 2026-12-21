@@ -1,0 +1,4 @@
+.chainmemory.env
+*.env
+__pycache__/
+node_modules/
